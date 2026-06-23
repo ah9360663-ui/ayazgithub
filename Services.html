@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Store</title>
+    <link rel="stylesheet" href="Style.Css">
+</head>
+<body>
+   <h1 style="text-align: center;">Products</h1> 
+   
+   <div class="services">
+
+    <div class="service">
+        <img src="watch img.jpg" alt="Watch">
+        <h3>Watch</h3>
+        <p>$50</p>
+        <button onclick="addToCart(Watch,50)">Add to Cart</button>
+    </div>
+   
+
+   <div class="service">
+        <img src="online-shopping (1).webp" alt="HeadPhones" >
+        <h3>HeadPhones</h3>
+        <p>$80</p>
+        <button onclick="addToCart(Headphone,80)">Add to Cart</button>
+    </div>
+
+    <div class="service">
+        <img src="online pic.webp" alt="Shoes" >
+        <h3>Shoes</h3>
+        <p>$120</p>
+        <button onclick="addToCart(Shoes,120)">Add to Cart</button>
+    </div>
+     </div>
+<hr>
+<h2>Cart</h2>
+<div id="cart"></div>
+<h3>Total: $<span id="total">0</span></h3>
+<script src="Java.script.js"></script>
+</body>
+</html>
